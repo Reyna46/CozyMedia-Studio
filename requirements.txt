@@ -1,0 +1,8 @@
+PySide6>=6.8.0
+Pillow>=11.0.0
+pillow-heif>=0.21.0
+yt-dlp>=2025.1.0
+pytest>=8.0.0
+pyinstaller>=6.10.0
+# Optional (for AI Voice / Instrumental stem extraction tab):
+# demucs>=4.0.0
