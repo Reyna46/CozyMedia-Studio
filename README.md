@@ -6,6 +6,18 @@ Designed with two handcrafted palettes — **Fireside Dark** and **Warm Cream La
 
 ---
 
+## Screenshots
+
+| Video & Audio Converter (Fireside Dark) | Downloader & AI Voice Extractor |
+| :---: | :---: |
+| ![Video Converter](docs/screenshots/converter-dark.png) | ![Downloader & AI Voice](docs/screenshots/downloader-dark.png) |
+
+| MetaClean Privacy Scrubber | Quick Video Tools (Cream Latte Light) |
+| :---: | :---: |
+| ![MetaClean](docs/screenshots/metaclean-dark.png) | ![Quick Tools Light](docs/screenshots/quicktools-light.png) |
+
+---
+
 ## Features
 
 ### 1. Multi-Format Video & Audio Converter
